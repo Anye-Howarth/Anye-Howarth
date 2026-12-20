@@ -5,4 +5,3 @@
   </a>
 </p>
 <img width="2048" height="164" alt="aaaaaaalll" src="https://github.com/user-attachments/assets/d8b019a1-5b60-477c-bb65-5afcd4e954a9" />
-<img width="2048" height="320" alt="tumblr_83e910697bb0123d81ae8f44cf106fe3_1c05227d_2048" src="https://github.com/user-attachments/assets/8564f825-25e3-4be0-ab93-94dc17af7ee4" />
